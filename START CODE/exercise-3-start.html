@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Flexing Box</title>
+    <style>
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            padding: 1rem;
+            gap: 1rem;
+            height: 100vh;
+        }
+        header,
+        footer {
+            border-radius: 0.5rem;
+            padding: 1rem;
+            color: white;
+        
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        header {
+            background-color: #1e90ff;
+        }
+
+        footer {
+            background-color: #4169e1;
+        }
+
+        .main-container {
+            display: flex;
+            flex-grow: 1;
+            gap: 1rem;
+        }
+        main {
+            background-color: #3cb371;
+            color: white;
+            flex-grow: 1;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            gap: 1rem;
+            display: flex;
+            flex-direction: column;
+        }
+        .main-label{
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-align: flex-start;
+        }
+        
+        .items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            flex-grow: 1;
+        }
+
+        .item {
+            background-color: #2f8d59;
+            display: flex;
+            border-radius: 0.5rem;
+            width: calc(25% - 1rem);
+            padding: 1rem;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            font-weight: bold;
+            justify-content: center;
+            box-shadow: 0 4px 8px #226741;
+        }
+
+        aside {
+            background-color: #ff6347;
+            border-radius: 0.5rem;
+            width: 200px;
+            padding: 1rem;
+            color: white;
+            display: flex;
+            text-align: flex-start;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+    </style>
+</head>
+<body>
+    <header>Header</header>
+    <div class="main-container">
+        <main>
+            <div class="main-label">Main</div>
+            <div class="items">
+                <div class="item">Item1</div>
+                <div class="item">Item2</div>
+                <div class="item">Item3</div>
+                <div class="item">Item4</div>
+                <div class="item">Item5</div>
+                <div class="item">Item6</div>
+                <div class="item">Item7</div>
+                <div class="item">Item8</div>
+            </div>
+        </main>
+        <aside>Sidebar</aside>
+    </div>
+    <footer>Footer</footer>
+</body>
+</html>
